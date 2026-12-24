@@ -83,12 +83,21 @@ print(comparison.head(10))
 
 # Actual vs Predicted Graph
 
+# Actual vs Predicted Graph
+
+plt.figure(figsize=(8, 6))
+
 plt.scatter(y_test, y_pred)
+
 plt.xlabel("Actual Charges")
 plt.ylabel("Predicted Charges")
 plt.title("Actual vs Predicted Insurance Charges")
-plt.show()
 
+plt.tight_layout()
+
+plt.savefig("outputs/actual_vs_predicted.png", dpi=300)
+
+plt.show()
 # New Prediction
 
 # New Prediction
@@ -120,3 +129,12 @@ with open("insurance_model.pkl", "rb") as file:
     loaded_model = pickle.load(file)
 
 print("Model Loaded Successfully!")
+
+#project results
+### Model Performance
+
+![Model Results](outputs/medical_insurance_project_results.png)
+
+### Actual vs Predicted Graph
+
+![Actual vs Predicted](outputs/actual_vs_predicted.png)

@@ -114,3 +114,7 @@ This project demonstrates a basic end-to-end Machine Learning workflow, includin
 ---
 
 **Developed as a beginner-level Machine Learning project.**
+## Project Results
+
+![Model Results](outputs/medical_insurance_project_results.png)
+
